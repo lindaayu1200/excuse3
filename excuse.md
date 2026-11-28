@@ -1,1 +1,1 @@
-I didn’t lose; my confidence interval escaped the scoring rubric.
+I didn’t lose; my confidence interval simply exceeded the rubric’s imagination.
